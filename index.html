@@ -840,6 +840,12 @@
       transform: none;
     }
   </style>
+<meta property="og:title" content="ReviewAI — Never Miss a Review Again">
+<meta property="og:description" content="AI drafts personalized Google review responses in minutes. Owner approves with one tap. $49/month. No contracts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mikedmote52.github.io/review-to-rank/">
+<script defer data-domain="mikedmote52.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzFhMWEyZSIvPjxwYXRoIGQ9Ik0xOCA0TDggMThoNmwtMiAxMCAxMC0xNGgtNnoiIGZpbGw9IiMzYjgyZjYiLz48L3N2Zz4=">
 </head>
 <body>
 
@@ -1241,14 +1247,18 @@
         <div class="section-label">Get early access</div>
         <h2>Join the waitlist</h2>
         <p>We're onboarding local businesses in Denver and surrounding areas first. Get in early and lock in founding member pricing.</p>
-        <form class="signup-form" onsubmit="submitForm(event)">
+        <form class="signup-form" action="https://formsubmit.co/mikedmote@yahoo.com" method="POST">
+          <input type="hidden" name="_subject" value="New Lead: ReviewAI">
+          <input type="hidden" name="_next" value="https://mikedmote52.github.io/review-to-rank/?thanks=1">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none">
           <div class="form-row">
-            <input class="form-input" type="text" placeholder="Your name" required />
-            <input class="form-input" type="text" placeholder="Business name" required />
+            <input class="form-input" type="text" placeholder="Your name" name="name" required />
+            <input class="form-input" type="text" placeholder="Business name" name="business" required />
           </div>
-          <input class="form-input" type="email" placeholder="Email address" required />
-          <input class="form-input" type="tel" placeholder="Phone number (for SMS demo)" />
-          <select class="form-select">
+          <input class="form-input" type="email" placeholder="Email address" name="email" required />
+          <input class="form-input" type="tel" placeholder="Phone number (for SMS demo)" name="phone" />
+          <select class="form-select" name="business_type">
             <option value="" disabled selected>Business type</option>
             <option>Restaurant / Cafe</option>
             <option>Salon / Spa / Barbershop</option>
